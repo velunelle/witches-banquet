@@ -104,7 +104,7 @@ python3 -m http.server 8000 --directory dist
 
 原创代码与本项目编写的文档采用 **MIT**，见 [LICENSE](LICENSE)。允许在保留版权与许可声明的条件下使用、修改、分发及商用代码。引用的第三方代码保留其原版权和许可证，不将其署名改成本项目作者。
 
-**MIT 不覆盖图片、角色头像、截图中的素材或字体。** 头像作者已明确授权项目发起者在本游戏中使用；这不等于许可把头像原文件放进公开仓库或授权他人复用。当前公开仓库的源码和可部署成品均不再附带头像原文件。本项目有权授权的 32 份 AI 水彩甜品与 16 份万圣节贴纸采用 CC BY 4.0，署名 Velunelle，允许修改、传播及商用，须注明来源、许可证及修改情况；字体和第三方库分别遵循原许可。
+**MIT 不覆盖图片、截图中的素材或字体。** 本项目有权授权的 32 份 AI 水彩甜品与 16 份万圣节贴纸采用 CC BY 4.0，署名 Velunelle，允许修改、传播及商用，须注明来源、许可证及修改情况；字体和第三方库分别遵循原许可。
 
 详细来源和授权范围见 [ASSETS.md](ASSETS.md) 和 [许可说明](docs/LICENSING.md)。
 
@@ -114,4 +114,4 @@ python3 -m http.server 8000 --directory dist
 
 [Play in your browser](https://witches-banquet.fuzzy-egret-1442.chatgpt.site/). Supports a computer opponent, two players on one device, and two-device online rooms. No account or model API is required. The interface is currently in Chinese. Online play uses PeerJS / WebRTC; connectivity depends on the network.
 
-Build with `npm ci && npm run build`; serve all files inside dist over HTTPS. Original code and project-authored documentation are MIT-licensed (Velunelle); retain third-party notices. The 32 project-generated dessert images and 16 journal stickers are licensed under CC BY 4.0 to the extent the project can grant rights: credit Velunelle, link the source and license, and indicate changes. Images, character portraits, fonts and third-party libraries have separate terms; see [ASSETS.md](ASSETS.md).
+Build with `npm ci && npm run build`; serve all files inside dist over HTTPS. Original code and project-authored documentation are MIT-licensed (Velunelle); retain third-party notices. The 32 project-generated dessert images and 16 journal stickers are licensed under CC BY 4.0 to the extent the project can grant rights: credit Velunelle, link the source and license, and indicate changes. Images, fonts and third-party libraries have separate terms; see [ASSETS.md](ASSETS.md).
