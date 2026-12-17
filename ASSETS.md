@@ -8,7 +8,7 @@
 | `docs/screenshots/*.jpg`（5份） | 两份当前公开游戏截图，以及项目发起者提供的三份手机截图，用于仓库介绍 | 截图仅展示本游戏，不额外授予其中头像、贴纸或字体的提取及复用权；各元素仍适用本表对应条款。 |
 | `public/assets/watercolor/water-*.webp`（32份） | 本项目生成的 AI 水彩甜品 | 由 Velunelle 按 CC BY 4.0 授权，可修改、传播及商用；须注明作者、来源、许可证链接和修改情况。仅在本项目有权授权的范围内授予，不自动适用代码 MIT 许可。 |
 | `public/assets/journal-v5/*.png`（16份） | 本项目生成并裁切的 AI 万圣节手账贴纸，参考用户给出的风格 | 由 Velunelle 按 CC BY 4.0 授权，条件同上；不包含原参考贴纸图。 |
-| `public/assets/halloween/avatar-*.webp`（2份） | 小红书博主 **野莓甜心**老师的 AI 创作；由项目发起者提供并说明作者允许使用 | 作者规则截图允许保存、自裁、头像和壁纸用途，禁止商用、倒卖、临摹、搬运、二创等。保留作者署名。本项目不授予额外权限；规则未明确允许将头像原文件随公开源码分发，此项仍需向作者确认。不能将“AI 创作”视为自动获得再分发许可。 |
+| 早期版角色头像（当前仓库不含原文件） | 小红书博主 **野莓甜心** 的 AI 创作，保留作者署名。 | 作者已明确同意项目发起者在本游戏内使用；不代表允许随公开仓库分发原文件或下游复用。公开仓库版改用南瓜与月亮图标。 |
 | `cute-round.ttf` | ZCOOL KuaiLe／站酷快乐体；https://github.com/googlefonts/zcool-kuaile | SIL OFL 1.1，保留 `licenses/ZCOOLKuaiLe-OFL.txt`。 |
 | `pacifico.ttf` | Pacifico；https://github.com/googlefonts/Pacifico | SIL OFL 1.1，保留 `licenses/Pacifico-OFL.txt`。 |
 | `public/vendor/peerjs.min.js` | PeerJS；https://github.com/peers/peerjs | MIT，保留 `licenses/PEERJS-LICENSE.txt`。 |

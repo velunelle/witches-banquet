@@ -51,7 +51,7 @@ export function createContent({ ui }) {
   }
   function credits() {
     openModal(
-      `<div class="credits"><h2>素材与鸣谢</h2><p>本项目所出现的所有甜品均为 AI 创作。</p><p>角色头像为小红书博主野莓甜心老师的 AI 创作。</p><p>背景音乐《南瓜糖果圆舞曲》《月亮躲猫猫》为本游戏编写的原创旋律。</p><p>开屏翻牌的设计参考 47、nival 与 baink 的 <a href="https://github.com/knacl47/between-us" target="_blank" rel="noopener">BETWEEN US</a> 开源项目（MIT 代码许可），本版使用重新制作的双人翻牌开屏。卡牌与蝙蝠动效为本游戏制作，动作节奏参考 <a href="https://github.com/qimingjiu/Trianon" target="_blank" rel="noopener">qimingjiu/Trianon</a>。</p><p>中文使用站酷快乐体，英文使用 Pacifico（均为 SIL OFL 字体许可）。联机使用 PeerJS。</p><p>原创代码的开源许可待项目发起者确认；字体与第三方库保留各自许可。角色头像仅享有本游戏使用权，不随源码开放额外授权。详细来源见项目 ASSETS.md。</p></div>`,
+      `<div class="credits"><h2>素材与鸣谢</h2><p>本项目所出现的所有甜品均为 AI 创作。</p><p>早期版角色头像由小红书博主野莓甜心创作。公开仓库版使用南瓜和月亮图标。</p><p>背景音乐《南瓜糖果圆舞曲》《月亮躲猫猫》为本游戏编写的原创旋律。</p><p>开屏翻牌的设计参考 47、nival 与 baink 的 <a href="https://github.com/knacl47/between-us" target="_blank" rel="noopener">BETWEEN US</a> 开源项目（MIT 代码许可），本版使用重新制作的双人翻牌开屏。卡牌与蝙蝠动效为本游戏制作，动作节奏参考 <a href="https://github.com/qimingjiu/Trianon" target="_blank" rel="noopener">qimingjiu/Trianon</a>。</p><p>中文使用站酷快乐体，英文使用 Pacifico（均为 SIL OFL 字体许可）。联机使用 PeerJS。</p><p>原创代码的开源许可待项目发起者确认；字体与第三方库保留各自许可。角色头像仅享有本游戏使用权，不随源码开放额外授权。详细来源见项目 ASSETS.md。</p></div>`,
     );
   }
   return { chooseMenu, rules, journal, scores, credits };
